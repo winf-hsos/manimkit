@@ -15,6 +15,14 @@ Vor der Produktion den Satz „Studierende sollen verfolgen können, wie …“ 
 
 Ploetzner, Berney und Bétrancourt (2021, [doi:10.1111/jcal.12476](https://doi.org/10.1111/jcal.12476)) fanden einen Vorteil für Animationen vor allem dann, wenn die Veränderung selbst gelernt werden muss. Ob ein Clip den Studierenden hilft, prüft eine neue Aufgabe.
 
+## Ein anderer Weg als die Folien
+
+Ein Video ist keine bewegte Kopie der Folien (Nicolas, 14.12.2026). Von den Folien übernimmt es nur die Geschichte, also die Reihenfolge der Gedanken; erklärt wird sie auf einem anderen Weg, stark visuell und getragen von Übergängen und Animationen. So bekommen die Studierenden, die der Folienvortrag nicht erreicht hat, einen zweiten Zugang.
+
+- Vor der Szene eine Bildidee suchen, die den Gedanken von selbst einsichtig macht, etwa Bits als Punkte in einer Spalte, aus denen zwei ein Paar bilden, das eine Spalte nach links wandert. Tabellen, Schaltpläne und Aufbauten der Folien nicht nachzeichnen.
+- Jeder neue Begriff wächst durch eine Verwandlung aus dem Bild davor; das Bild wechselt selten hart, und erklärender Text im Bild bleibt knapp.
+- Kurz bleiben: 60 bis 100 Sekunden sind das Ziel, zwei Minuten die obere Grenze.
+
 ## Inhalt
 
 - Eine Lernfrage je Clip. Beispiel und Fachbegriffe kommen aus der Lektion, zu der das Video gehört.

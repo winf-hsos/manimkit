@@ -1,5 +1,5 @@
-"""Shapes that recur in computer science clips: logic gates, wires, lamps and
-the boxes a circuit disappears into, drawn like the gates on the stagekit
+"""Shapes that recur in computer science clips: logic gates, wires, lamps,
+bit dots and the boxes a circuit disappears into, drawn like the gates on the stagekit
 slides (outline only, distinctive shapes after IEEE 91).
 
 Every gate is a VGroup with `.inputs` (points, top first) and `.output`, so
@@ -75,3 +75,13 @@ def lamp(x, y, r=.13, color="#7D868F", width=2.5):
 
 def box(x, y, w, h, color="#B6BEC6", width=2.5, radius=.08):
     return RoundedRectangle(width=w, height=h, corner_radius=radius, stroke_color=color, stroke_width=width).move_to(_p(x, y))
+
+
+def place(x, y, r=.2, color="#4A5259", width=2.5):
+    """An empty place for one bit: a ring that a bit dot can fill."""
+    return Circle(radius=r, stroke_color=color, stroke_width=width).move_to(_p(x, y))
+
+
+def bit_dot(x, y, r=.2, color="#FFFFFF"):
+    """A one as a solid dot, sized to sit in a place of the same radius."""
+    return Circle(radius=r, stroke_width=0, fill_color=color, fill_opacity=1).move_to(_p(x, y))
