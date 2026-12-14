@@ -1,0 +1,4 @@
+# One spoken sentence per line. A | before a word is a mark the scene can follow.
+What number do these three digits show?
+In binary, each place is worth |twice the place to its right.
+So |one four, |no two and |one one make |five.

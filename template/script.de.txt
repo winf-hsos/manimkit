@@ -1,0 +1,4 @@
+# Dieselben Sätze, Zeile für Zeile, mit den Marken an den passenden Wörtern.
+Welche Zahl zeigen diese drei Ziffern?
+Im Binärsystem ist jede Stelle |doppelt so viel wert wie die rechts daneben.
+Also ergeben |eine Vier, |keine Zwei und |eine Eins zusammen |fünf.

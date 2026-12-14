@@ -1,0 +1,10 @@
+build/
+media/
+__pycache__/
+*.pyc
+.venv/
+take.*
+*.mp4
+*.wav
+*.mp3
+*.egg-info/

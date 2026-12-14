@@ -1,0 +1,40 @@
+# A clip for manimkit. Paths are relative to this file.
+
+[clip]
+id = "{id}"                       # file names: {id}.en.mp4, {id}.de.mp4
+title = "Binary 101"              # in the file's metadata
+topic = "number systems"          # top right in the header
+brand = "hands-on-computer-science.de"   # top left in the header
+style = "{style}"                 # the stagekit style.toml of the decks it belongs with
+reference = "en"                  # the language the scene is made for; it sets the pace
+speed = 0.86                      # the voice slowed to this pace, same pitch
+still = 1.0                       # second of the poster frame (taken without subtitles)
+scene = "scene.py"
+class = "Clip"
+
+[timing]
+start = 0.5                       # the first sentence starts here
+pause = 0.6                       # after every sentence, in the reference language
+pauses = { 0 = 1.2 }              # after single sentences: time to look, or to think after a question
+# comma_pauses = { 2 = 0.38 }     # extra silence after each comma of a sentence
+
+# [timing.de]                     # a table per language overrides the one above
+
+[voice]
+name = ""                         # the voice as ElevenLabs calls it
+voice_id = ""                     # from ElevenLabs; private, so it is filled in only in the clip folder
+model_id = "eleven_multilingual_v2"
+
+[audio]
+voice_rms = -23.6                 # speech in dBFS before mastering; -23.6 gives the pilot films' -16 LUFS
+
+[music]
+piano = true
+level = -12.5                     # dB, under the voice
+
+[captions]
+width = 1500                      # px of 1920 before a phrase is split
+# splits = { 1 = [6] }            # fixed split points: before word 6 of sentence 1
+
+[output]
+max_mb = 10                       # what the platform takes
