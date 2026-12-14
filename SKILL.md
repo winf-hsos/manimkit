@@ -12,6 +12,7 @@ Ein Erklärvideo zeigt eine Veränderung, die man verfolgen muss, um sie zu vers
 | `docs/guidelines.md` | **vor jedem neuen Video ganz**: wann ein Video lohnt, Bild, Ton, Untertitel, Prüfung |
 | `template/` | Aufbau eines Clip-Ordners; `scene.py` ist ein kleines vollständiges Beispiel |
 | `manimkit/scene.py` | die Hilfen einer Szene (`at`, `txt`, `num`, `heading`, `rim`, `wipe`, `end`) |
+| `manimkit/shapes.py` | Gatter (AND, OR, XOR), Leitungen, Lampen und Kästen wie auf den Folien |
 | `docs/hocs.md` | wenn das Video auf hands-on-computer-science.de kommt |
 
 ## Die Grundsätze
