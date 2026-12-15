@@ -50,6 +50,7 @@ Ein Video ist keine bewegte Kopie der Folien (Nicolas, 14.12.2026). Von den Foli
 - Leise Klaviermusik ist optional (`[music] piano`): ein eigens synthetisiertes Stück mit 60 Schlägen je Minute, 12,5 dB unter der Stimme. Sie darf leise Konsonanten nicht überdecken.
 - Der fertige Film liegt bei etwa −16 LUFS.
 - **Abkürzungen, die man als Wort spricht, bekommen ihre Sprechform** (Nicolas, 15.12.2026): Die Stimme buchstabiert großgeschriebene Wörter wie AND sonst. Im Skript steht dann `AND{and}`: Die Untertitel zeigen AND, die Stimme sagt „and“. Satzzeichen stehen hinter der Klammer (`AND{and},`). Nach der Aufnahme an der Dauer des Worts in `words.json` prüfen, ob es gesprochen und nicht buchstabiert wurde.
+- **Ziffern als Wörter so stellen, dass sie betont werden** (Nicolas, 15.12.2026): „a dot for every one“ klingt wie „everyone“, weil die Stimme „every one“ zusammenzieht und „one“ tief und kurz spricht. Besser ist ein Satzbau, der nur die Ziffer zulässt („a dot stands for a one“), und dazu Anführungszeichen in der Sprechform (`one{"one"}`), die das Wort etwa doppelt so lang und höher sprechen lassen. Prüfen lässt sich das an der Dauer des Worts (unbetont etwa 0,22 s, betont 0,45 s).
 - Betonung und Satzzeichen: Ohne Satzzeichen endet ein Wort am Satzende oft abrupt. Im Bild und in den Untertiteln steht das Satzzeichen, das gemeint ist, auch wenn der Sprechtext für die Aufnahme ein anderes braucht.
 
 ## Untertitel
