@@ -39,6 +39,15 @@ class Script(unittest.TestCase):
         s = parse_line("So |one four, |no two make |five.")
         self.assertEqual(s.text, "So one four, no two make five.")
         self.assertEqual(s.marks, [1, 3, 6])
+        self.assertEqual(s.said, s.text)
+
+    def test_a_word_can_be_shown_one_way_and_spoken_another(self):
+        s = parse_line("That is the |AND{and} gate, not XOR{ex-or}.")
+        self.assertEqual(s.text, "That is the AND gate, not XOR.")
+        self.assertEqual(s.said, "That is the and gate, not ex-or.")
+        self.assertEqual(s.marks, [3])
+        with self.assertRaises(ValueError):
+            parse_line("a {and} alone")
 
     def test_languages_need_the_same_marks(self):
         with tempfile.TemporaryDirectory() as d:

@@ -37,6 +37,7 @@ Ein Video ist keine bewegte Kopie der Folien (Nicolas, 14.12.2026). Von den Foli
 - **Kopfzeile**: links oben genau die Adresse der Seite (`brand`), ohne Logo davor, rechts das Thema (`topic`), darunter eine feine Linie. Sie bleibt das ganze Video über stehen.
 - **Szenenüberschriften** haben höchstens eine Zeile, auch in der Übersetzung, und keine zweite darunter. Erklären die Beschriftungen die Szene schon, entfällt die Überschrift: beim Vergleich der Stellenwerte genügen „binary“ und „decimal“ an ihrer Zahlenreihe.
 - Alle Texte im Bild sind englisch und klein geschrieben, wie auf den englischen Folien, in jeder Sprachfassung.
+- **Linien liegen immer hinter den Objekten, die sie verbinden** (Nicolas, 15.12.2026): Leitungen, Stummel und Verbinder laufen hinter Punkten, Gattern, Lampen und Kästen, auch wenn sie später entstehen oder ein Punkt über sie wandert. `wire()` aus `manimkit.shapes` liegt deshalb auf Ebene −1; eigene Verbindungslinien bekommen `set_z_index(-1)`.
 - Den unteren Rand für die Untertitel frei halten (unterhalb von y = −3 in Szeneneinheiten).
 - Den Clip auch in der Breite der Textspalte und auf dem Handy beurteilen, besonders Zahlen, Formeln und Zeilenlängen.
 - Anfang, Übergänge, Zwischenzustände und Ende als Einzelbilder ansehen: überlagerte Zahlen, abgeschnittene Texte, Pfeile, Lesbarkeit mit Untertiteln.
@@ -48,6 +49,7 @@ Ein Video ist keine bewegte Kopie der Folien (Nicolas, 14.12.2026). Von den Foli
 - Rauschen wird vor dem Schnitt gemindert, geschnitten wird an der leisesten Stelle zwischen zwei Sätzen, die Ränder werden weich ausgeblendet, und ein sehr leiser gleichmäßiger Raumton bleibt darunter, damit keine digitale Stille die Schnitte verrät. Wörter und Atem an jeder Naht anhören.
 - Leise Klaviermusik ist optional (`[music] piano`): ein eigens synthetisiertes Stück mit 60 Schlägen je Minute, 12,5 dB unter der Stimme. Sie darf leise Konsonanten nicht überdecken.
 - Der fertige Film liegt bei etwa −16 LUFS.
+- **Abkürzungen, die man als Wort spricht, bekommen ihre Sprechform** (Nicolas, 15.12.2026): Die Stimme buchstabiert großgeschriebene Wörter wie AND sonst. Im Skript steht dann `AND{and}`: Die Untertitel zeigen AND, die Stimme sagt „and“. Satzzeichen stehen hinter der Klammer (`AND{and},`). Nach der Aufnahme an der Dauer des Worts in `words.json` prüfen, ob es gesprochen und nicht buchstabiert wurde.
 - Betonung und Satzzeichen: Ohne Satzzeichen endet ein Wort am Satzende oft abrupt. Im Bild und in den Untertiteln steht das Satzzeichen, das gemeint ist, auch wenn der Sprechtext für die Aufnahme ein anderes braucht.
 
 ## Untertitel

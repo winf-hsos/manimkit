@@ -58,9 +58,15 @@ def xor_gate(x, y, w=1.1, h=.9, color="#B6BEC6", width=3.5):
 
 
 def wire(points, color="#4A5259", width=2.5) -> VMobject:
-    """A wire through the given points, corners and all."""
+    """A wire through the given points, corners and all.
+
+    It lies behind everything else (z_index -1), so a dot that travels along it,
+    or a gate, lamp or place it ends at, is never crossed by it, whatever order
+    they were added in (Nicolas, 2026-12-15: lines always behind what they connect).
+    """
     v = VMobject(stroke_color=color, stroke_width=width)
     v.set_points_as_corners([_p(*q[:2]) for q in points])
+    v.set_z_index(-1)
     return v
 
 

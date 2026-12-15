@@ -178,10 +178,13 @@ def narrate(clip: Clip, lang: str):
         cuts.append(min(range(lo, hi + 1, 40), key=level))
     cuts.append(min(len(voice), round((b[-1] + .35) * RATE)))
 
+    sentences = clip.script(lang)
     pieces, words = [], []
     for i, m in enumerate(lines):
         piece = voice[cuts[i]:cuts[i + 1]].copy()
         found = [[w.group(), a[m.start() + w.start()], b[m.start() + w.end() - 1]] for w in re.finditer(r"\S+", m.group())]
+        for k, shown in enumerate(sentences[i].text.split()):
+            found[k][0] = shown          # the subtitles show AND where the voice said "and"
         if i in comma_pauses:
             # silence after each comma, in seconds of the video: time for the
             # picture to show one thing after the other

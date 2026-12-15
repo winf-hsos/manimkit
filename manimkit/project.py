@@ -15,6 +15,10 @@ A `|` in front of a word in a script is a mark: the scene can tie a motion to
 it (self.at(i, mark=k)), and the translation puts its marks on the matching
 words, so every language keeps the picture in step with its own words. Marks
 are never spoken and never shown.
+
+A word can say how it is spoken: `AND{and}` shows AND in the subtitles and
+has the voice say "and", where it would spell out the letters otherwise.
+Punctuation goes after the braces (`AND{and},`); the spoken form is one word.
 """
 from __future__ import annotations
 
@@ -26,24 +30,37 @@ from pathlib import Path
 from .style import Style, load_style
 
 MARK = "|"
+SAID = re.compile(r"^(.+?)\{([^{}\s]+)\}([^{}]*)$")
 
 
 @dataclass
 class Sentence:
-    text: str                 # as spoken and shown, without marks
+    text: str                 # as shown, without marks
     marks: list[int]          # indices of the marked words
+    said: str = ""            # as spoken, where a word says so with {…}; else the text
+
+    def __post_init__(self):
+        self.said = self.said or self.text
 
 
 def parse_line(line: str) -> Sentence:
-    words, marks = [], []
+    words, said, marks = [], [], []
     for k, word in enumerate(line.split()):
         if word.startswith(MARK):
             marks.append(k)
             word = word[len(MARK):]
         if not word:
             raise ValueError(f"a mark stands alone in: {line}")
-        words.append(word)
-    return Sentence(" ".join(words), marks)
+        m = SAID.match(word)
+        if m:
+            words.append(m[1] + m[3])
+            said.append(m[2] + m[3])
+        elif "{" in word or "}" in word:
+            raise ValueError(f"a spoken form needs a word in front and no space inside: {word}")
+        else:
+            words.append(word)
+            said.append(word)
+    return Sentence(" ".join(words), marks, " ".join(said))
 
 
 def parse_script(text: str) -> list[Sentence]:
@@ -103,7 +120,7 @@ class Clip:
 
     def spoken(self, lang: str) -> str:
         """The text the voice reads: the sentences, one per line, without marks."""
-        return "\n".join(s.text for s in self.script(lang))
+        return "\n".join(s.said for s in self.script(lang))
 
     def take(self, lang: str, suffix: str) -> Path:
         return self.root / f"take.{lang}.{suffix}"
